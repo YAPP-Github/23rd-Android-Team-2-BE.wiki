@@ -5,7 +5,7 @@
 <table style="font-weight : bold">
     <tr>
         <td align="center">
-            <a href="https://github.com/Shinyubin989">                 
+            <a href="https://github.com/pott-101">                 
                 <img alt="김기서" src="https://avatars.githubusercontent.com/pott-101" width="80" />            
             </a>
         </td>
