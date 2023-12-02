@@ -5,12 +5,12 @@
 <table style="font-weight : bold">
     <tr>
         <td align="center">
-            <a href="https://github.com/pott-101">                 
+            <a href="https://github.com/rlarltj">                 
                 <img alt="김기서" src="https://avatars.githubusercontent.com/pott-101" width="80" />            
             </a>
         </td>
         <td align="center">
-            <a href="https://github.com/rlarltj">                 
+            <a href="https://github.com/kimdoha">                 
                 <img alt="김도하" src="https://avatars.githubusercontent.com/kimdoha" width="80" />            
             </a>
         </td>
