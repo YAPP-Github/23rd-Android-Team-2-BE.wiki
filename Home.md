@@ -6,7 +6,7 @@
     <tr>
         <td align="center">
             <a href="https://github.com/Shinyubin989">                 
-                <img alt="김기서" src="https://avatars.githubusercontent.com/rlarltj" width="80" />            
+                <img alt="김기서" src="https://avatars.githubusercontent.com/pott-101" width="80" />            
             </a>
         </td>
         <td align="center">
